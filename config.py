@@ -1,0 +1,13 @@
+APP_NAME='Disaster Response V2'
+GDACS_SEARCH='https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH'
+USGS_DAY='https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson'
+NOMINATIM='https://nominatim.openstreetmap.org/search'
+IP_LOCATION='https://ipapi.co/json/'
+OVERPASS='https://overpass-api.de/api/interpreter'
+OSRM='https://router.project-osrm.org/route/v1/driving'
+USER_AGENT='DisasterResponseV2/2.0 educational prototype'
+TIMEOUT=15
+RADIUS_KM=20
+MESH_PORT=45454
+BROADCAST='255.255.255.255'
+MAX_HOPS=3

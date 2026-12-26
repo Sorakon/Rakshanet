@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>/*CSS*/
+body{margin:0;font:15px sans-serif;background:#111820;color:#eee;display:flex;flex-direction:column;height:100vh}nav{display:flex}nav button{flex:1;border-radius:0}main{flex:1;overflow:auto;padding:8px}section{display:none}section.on{display:block}
+button,input{font:inherit;padding:10px;margin:2px;border-radius:6px;border:0;background:#2b3a4a;color:#fff}input{background:#fff;color:#000;width:65%}.sos{background:#c62828;width:100%;font-size:20px}div.c{background:#1c2733;border-radius:8px;padding:8px;margin:6px 0;white-space:pre-wrap}.a{border-left:5px solid #e53935}#m{height:65vh}#st{padding:6px;font-size:12px}</style>
+<div id=st></div><nav></nav><main>
+<section id=Alerts><button onclick=refresh()>Refresh</button><input id=q placeholder="Set place manually"><button onclick=find()>Set</button><div id=al></div></section>
+<section id=Map><div id=m></div><div id=pl></div></section>
+<section id=Mesh><button class=sos onclick=sos()>SEND SOS</button><button onclick="send('I am safe','safe')">I am safe</button><button onclick=N.wifi()>Wi-Fi settings</button><br><input id=nm placeholder="Your name"><br><input id=tx placeholder=Message><button onclick=say()>Send</button><div id=pe class=c></div><div id=log></div></section>
+<section id=Safety></section></main><script>/*LEAFLET*/</script><script>/*APP*/</script>
